@@ -1,0 +1,5 @@
+{
+  "name": "BioResponse Classifier",
+  "description": "A modern web interface for BioResponse Machine Learning predictions using CSV data uploads.",
+  "requestFramePermissions": []
+}
